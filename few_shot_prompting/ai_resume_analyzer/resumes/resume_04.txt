@@ -1,0 +1,6 @@
+Name: Sanstitha
+Email: sanstitha@example.com
+Skills: Java, Python, SQL, Git.
+Experience: 3 years in Software Development.
+Education: Bachelor of Computer Science.
+Projects: Employee Management System and Web Application.

@@ -1,0 +1,6 @@
+Name: Divya
+Email: divya@example.com
+Skills: HTML, CSS, JavaScript, Python.
+Experience: 2 years in Web Development.
+Education: Bachelor of Computer Applications.
+Projects: Portfolio Website and E-commerce Website.

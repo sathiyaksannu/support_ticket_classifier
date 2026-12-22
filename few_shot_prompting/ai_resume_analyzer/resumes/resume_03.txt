@@ -1,0 +1,6 @@
+Name: Priya Sharma
+Email: priya@example.com
+Skills: Python, SQL, Excel, Power BI.
+Experience: 4 years in Data Analysis.
+Education: Bachelor of Information Technology.
+Projects: Sales Dashboard and Customer Data Analysis.

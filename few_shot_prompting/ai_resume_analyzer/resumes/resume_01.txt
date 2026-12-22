@@ -1,0 +1,7 @@
+Name: Shanshini
+Email: shanshini@example.com
+Phone: 9876543210
+Skills: Python, SQL, Pandas, NumPy, Machine Learning.
+Experience: 2 years of experience in Python development.
+Education: Bachelor of Computer Science.
+Projects: Customer Churn Prediction and Sales Data Analysis.

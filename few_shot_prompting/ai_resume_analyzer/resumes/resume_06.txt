@@ -1,0 +1,6 @@
+Name: Karthik
+Email: karthik@example.com
+Skills: Python, SQL, Tableau.
+Experience: 5 years in Business Analysis.
+Education: Bachelor of Commerce.
+Projects: Business Reports and Sales Analysis.

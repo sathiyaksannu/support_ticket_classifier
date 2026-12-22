@@ -1,0 +1,6 @@
+Name: Ananya
+Email: ananya@example.com
+Skills: Python, Pandas, NumPy, Machine Learning.
+Experience: 2 years in Python Development.
+Education: Bachelor of Computer Science.
+Projects: Customer Churn Prediction and Data Analysis.

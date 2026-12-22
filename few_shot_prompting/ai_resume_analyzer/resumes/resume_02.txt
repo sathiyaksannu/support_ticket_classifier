@@ -1,0 +1,6 @@
+Name: Shanshini
+Email: shanshini@example.com
+Skills: Python, SQL, Machine Learning.
+Experience: 3 years in Data Analysis.
+Education: Bachelor of Computer Science.
+Projects: Customer Churn Prediction.
