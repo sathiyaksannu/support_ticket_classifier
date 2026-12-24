@@ -1,0 +1,6 @@
+Name: Meena
+Email: meena@example.com
+Skills: Python, Excel, SQL.
+Experience: 1 year in Data Entry and Analysis.
+Education: Bachelor of Science.
+Projects: Student Records Management.
