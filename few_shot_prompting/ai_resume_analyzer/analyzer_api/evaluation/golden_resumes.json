@@ -1,0 +1,51 @@
+
+[
+    {
+        "id": 1,
+        "candidate_name": "John",
+        "resume": "John has experience in Python, SQL, Pandas and Machine Learning.",
+        "expected_skills": ["Python", "SQL", "Pandas", "Machine Learning"]
+    },
+    {
+        "id": 2,
+        "candidate_name": "Priya",
+        "resume": "Priya works with Java, Spring Boot, MySQL and REST API development.",
+        "expected_skills": ["Java", "Spring Boot", "MySQL", "REST API"]
+    },
+    {
+        "id": 3,
+        "candidate_name": "David",
+        "resume": "David has skills in Python, Django, PostgreSQL and Docker.",
+        "expected_skills": ["Python", "Django", "PostgreSQL", "Docker"]
+    },
+    {
+        "id": 4,
+        "candidate_name": "Sarah",
+        "resume": "Sarah is experienced in HTML, CSS, JavaScript and React.",
+        "expected_skills": ["HTML", "CSS", "JavaScript", "React"]
+    },
+    {
+        "id": 5,
+        "candidate_name": "Arun",
+        "resume": "Arun knows Excel, Power BI, SQL and Data Visualization.",
+        "expected_skills": ["Excel", "Power BI", "SQL", "Data Visualization"]
+    },
+    {
+        "id": 6,
+        "candidate_name": "Meena",
+        "resume": "Meena has experience in AWS, Azure, Linux and Kubernetes.",
+        "expected_skills": ["AWS", "Azure", "Linux", "Kubernetes"]
+    },
+    {
+        "id": 7,
+        "candidate_name": "Rahul",
+        "resume": "Rahul works with TensorFlow, PyTorch, Python and Deep Learning.",
+        "expected_skills": ["TensorFlow", "PyTorch", "Python", "Deep Learning"]
+    },
+    {
+        "id": 8,
+        "candidate_name": "Anita",
+        "resume": "Anita has experience in Git, GitHub, Agile and Software Testing.",
+        "expected_skills": ["Git", "GitHub", "Agile", "Software Testing"]
+    }
+]
