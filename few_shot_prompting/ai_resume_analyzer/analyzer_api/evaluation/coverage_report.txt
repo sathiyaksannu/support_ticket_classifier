@@ -1,0 +1,16 @@
+Code Coverage Report
+
+Tool: pytest-cov
+
+Total Tests: 4
+Passed: 4
+Failed: 0
+
+Total Statements: 75
+Missing Statements: 19
+
+Code Coverage: 75%
+
+Result:
+All 4 tests passed successfully.
+The code coverage is 75%.
